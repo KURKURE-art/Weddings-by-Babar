@@ -1,0 +1,2320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weddings by Babar | Wedding Photography & Films</title>
+
+<meta
+    name="description"
+    content="Weddings by Babar — Wedding Photography, Films and unforgettable moments."
+>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+>
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Montserrat",sans-serif;
+    background:#0c0b0a;
+    color:#f5f1ea;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    display:block;
+    width:100%;
+}
+
+
+/* =====================================================
+   VARIABLES
+===================================================== */
+
+:root{
+
+    --black:#0c0b0a;
+    --black2:#13110f;
+
+    --cream:#f5f1ea;
+    --muted:#aaa29a;
+
+    --gold:#c9a96a;
+    --gold-light:#e3c991;
+
+    --border:rgba(201,169,106,.22);
+
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+    background:rgba(12,11,10,.82);
+
+    backdrop-filter:blur(16px);
+
+    border-bottom:1px solid rgba(255,255,255,.06);
+
+}
+
+.navbar{
+
+    max-width:1250px;
+
+    margin:auto;
+
+    min-height:82px;
+
+    padding:0 30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+
+/* LOGO */
+
+.logo{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.logo-main{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:34px;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    color:var(--cream);
+
+}
+
+.logo-main span{
+
+    color:var(--gold);
+
+}
+
+.logo-sub{
+
+    margin-top:2px;
+
+    font-size:8px;
+
+    letter-spacing:3px;
+
+    color:#938c83;
+
+    text-transform:uppercase;
+
+}
+
+
+/* NAV */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:34px;
+
+}
+
+.nav-links a{
+
+    color:#d8d2ca;
+
+    font-size:11px;
+
+    letter-spacing:1.5px;
+
+    text-transform:uppercase;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--gold);
+
+}
+
+
+/* NAV CTA */
+
+.nav-cta{
+
+    padding:12px 20px;
+
+    border:1px solid var(--gold);
+
+    color:var(--gold)!important;
+
+}
+
+.nav-cta:hover{
+
+    background:var(--gold);
+
+    color:#111!important;
+
+}
+
+
+/* MOBILE BUTTON */
+
+.menu-btn{
+
+    display:none;
+
+    background:none;
+
+    border:0;
+
+    color:white;
+
+    font-size:27px;
+
+    cursor:pointer;
+
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            rgba(201,169,106,.13),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #090807,
+            #171310
+        );
+
+}
+
+
+/*
+    PHOTO PLACEHOLDER
+
+    Replace this background with a real
+    Weddings by Babar photograph later.
+*/
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+        linear-gradient(
+            rgba(0,0,0,.48),
+            rgba(0,0,0,.78)
+        );
+
+    z-index:1;
+
+}
+
+
+/* Decorative frame */
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:82%;
+    height:78%;
+
+    border:1px solid rgba(201,169,106,.18);
+
+    z-index:2;
+
+    pointer-events:none;
+
+}
+
+
+.hero-content{
+
+    position:relative;
+
+    z-index:3;
+
+    max-width:950px;
+
+    padding:120px 25px 80px;
+
+}
+
+
+.hero-label{
+
+    font-size:10px;
+
+    letter-spacing:5px;
+
+    color:var(--gold);
+
+    text-transform:uppercase;
+
+    margin-bottom:25px;
+
+}
+
+
+.hero h1{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:clamp(65px,10vw,125px);
+
+    line-height:.82;
+
+    font-weight:500;
+
+}
+
+
+.hero h1 span{
+
+    color:var(--gold);
+
+    font-style:italic;
+
+}
+
+
+.hero-text{
+
+    max-width:650px;
+
+    margin:35px auto 0;
+
+    color:#c2bbb3;
+
+    font-size:13px;
+
+    line-height:2;
+
+}
+
+
+.hero-buttons{
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 28px;
+
+    font-size:10px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    transition:.3s;
+
+}
+
+
+.btn-gold{
+
+    background:var(--gold);
+
+    color:#111;
+
+}
+
+.btn-gold:hover{
+
+    background:var(--gold-light);
+
+    transform:translateY(-3px);
+
+}
+
+
+.btn-outline{
+
+    border:1px solid var(--gold);
+
+    color:var(--gold);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--gold);
+
+    color:#111;
+
+    transform:translateY(-3px);
+
+}
+
+
+/* =====================================================
+   COMMON
+===================================================== */
+
+section{
+
+    padding:120px 25px;
+
+}
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.section-label{
+
+    color:var(--gold);
+
+    font-size:10px;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    margin-bottom:16px;
+
+}
+
+.section-title{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:clamp(48px,7vw,78px);
+
+    font-weight:500;
+
+    line-height:.95;
+
+}
+
+.section-text{
+
+    color:var(--muted);
+
+    font-size:13px;
+
+    line-height:2;
+
+    max-width:650px;
+
+    margin-top:22px;
+
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.intro{
+
+    background:var(--cream);
+
+    color:#191613;
+
+    text-align:center;
+
+}
+
+.intro .section-label{
+
+    color:#987a42;
+
+}
+
+.intro .section-text{
+
+    color:#706960;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+}
+
+.intro-title{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:clamp(40px,6vw,68px);
+
+    font-weight:500;
+
+    max-width:900px;
+
+    margin:auto;
+
+    line-height:1;
+
+}
+
+
+/* =====================================================
+   SERVICES
+===================================================== */
+
+.services{
+
+    background:#11100e;
+
+}
+
+.services-heading{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:end;
+
+    gap:40px;
+
+}
+
+.services-heading .section-text{
+
+    margin:0;
+
+}
+
+
+.services-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:18px;
+
+    margin-top:65px;
+
+}
+
+
+.service{
+
+    position:relative;
+
+    min-height:340px;
+
+    padding:40px 32px;
+
+    background:#181613;
+
+    border:1px solid rgba(255,255,255,.06);
+
+    transition:.4s;
+
+    overflow:hidden;
+
+}
+
+.service:hover{
+
+    transform:translateY(-8px);
+
+    border-color:var(--border);
+
+}
+
+
+.service-number{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:55px;
+
+    color:rgba(201,169,106,.25);
+
+}
+
+
+.service h3{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:36px;
+
+    font-weight:500;
+
+    margin-top:15px;
+
+}
+
+
+.service p{
+
+    color:#969087;
+
+    font-size:12px;
+
+    line-height:1.9;
+
+    margin-top:15px;
+
+}
+
+
+.service-link{
+
+    position:absolute;
+
+    bottom:30px;
+
+    color:var(--gold);
+
+    font-size:9px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+
+/* =====================================================
+   PORTFOLIO
+===================================================== */
+
+.portfolio{
+
+    background:#0c0b0a;
+
+}
+
+
+.portfolio-grid{
+
+    margin-top:60px;
+
+    display:grid;
+
+    grid-template-columns:repeat(12,1fr);
+
+    gap:15px;
+
+}
+
+
+.photo{
+
+    position:relative;
+
+    min-height:370px;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(201,169,106,.14),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #27221d,
+            #11100e
+        );
+
+    overflow:hidden;
+
+}
+
+
+.photo:nth-child(1){
+
+    grid-column:span 7;
+
+    min-height:560px;
+
+}
+
+.photo:nth-child(2){
+
+    grid-column:span 5;
+
+}
+
+.photo:nth-child(3){
+
+    grid-column:span 5;
+
+}
+
+.photo:nth-child(4){
+
+    grid-column:span 7;
+
+    min-height:560px;
+
+}
+
+
+.photo-content{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:end;
+
+    padding:30px;
+
+    background:
+
+        linear-gradient(
+            transparent 40%,
+            rgba(0,0,0,.9)
+        );
+
+}
+
+
+.photo-content small{
+
+    color:var(--gold);
+
+    font-size:9px;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+}
+
+
+.photo-content h3{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:36px;
+
+    font-weight:500;
+
+    margin-top:5px;
+
+}
+
+
+/* =====================================================
+   WHY US
+===================================================== */
+
+.why{
+
+    background:#161411;
+
+}
+
+
+.why-grid{
+
+    margin-top:60px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:1px;
+
+    background:rgba(201,169,106,.15);
+
+}
+
+
+.why-card{
+
+    background:#161411;
+
+    padding:45px;
+
+}
+
+
+.why-card span{
+
+    color:var(--gold);
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:30px;
+
+}
+
+
+.why-card h3{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:32px;
+
+    font-weight:500;
+
+    margin-top:12px;
+
+}
+
+
+.why-card p{
+
+    color:#918a82;
+
+    font-size:12px;
+
+    line-height:1.9;
+
+    margin-top:12px;
+
+}
+
+
+/* =====================================================
+   PROCESS
+===================================================== */
+
+.process{
+
+    background:var(--cream);
+
+    color:#171411;
+
+}
+
+
+.process .section-label{
+
+    color:#987a42;
+
+}
+
+
+.process-grid{
+
+    margin-top:60px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+}
+
+
+.step{
+
+    padding:35px 25px;
+
+    border-left:1px solid rgba(80,60,30,.2);
+
+}
+
+
+.step-number{
+
+    color:#987a42;
+
+    font-size:10px;
+
+    letter-spacing:3px;
+
+}
+
+
+.step h3{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:31px;
+
+    font-weight:500;
+
+    margin-top:18px;
+
+}
+
+
+.step p{
+
+    color:#716a61;
+
+    font-size:12px;
+
+    line-height:1.9;
+
+    margin-top:12px;
+
+}
+
+
+/* =====================================================
+   INSTAGRAM
+===================================================== */
+
+.instagram{
+
+    text-align:center;
+
+    background:#0c0b0a;
+
+}
+
+
+.instagram .section-text{
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+}
+
+
+.instagram-box{
+
+    margin:55px auto 0;
+
+    max-width:700px;
+
+    padding:55px 30px;
+
+    border:1px solid var(--border);
+
+    background:#13110f;
+
+}
+
+
+.instagram-icon{
+
+    font-size:45px;
+
+    color:var(--gold);
+
+}
+
+
+.instagram-handle{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:42px;
+
+    margin-top:15px;
+
+}
+
+
+.instagram-box p{
+
+    color:#888;
+
+    font-size:12px;
+
+    margin:10px 0 25px;
+
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.cta{
+
+    text-align:center;
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(201,169,106,.13),
+            transparent 50%
+        ),
+
+        #11100e;
+
+}
+
+
+.cta h2{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:clamp(50px,8vw,90px);
+
+    line-height:.9;
+
+    font-weight:500;
+
+}
+
+
+.cta p{
+
+    max-width:600px;
+
+    margin:25px auto 35px;
+
+    color:#969087;
+
+    font-size:13px;
+
+    line-height:1.9;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    padding:35px 25px;
+
+    background:#080807;
+
+    border-top:1px solid rgba(255,255,255,.06);
+
+}
+
+
+.footer{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+
+.footer-logo{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:27px;
+
+}
+
+
+.footer-logo span{
+
+    color:var(--gold);
+
+}
+
+
+.footer p{
+
+    color:#666;
+
+    font-size:9px;
+
+    letter-spacing:1px;
+
+}
+
+
+/* =====================================================
+   FLOATING INSTAGRAM
+===================================================== */
+
+.instagram-float{
+
+    position:fixed;
+
+    right:23px;
+
+    bottom:23px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:var(--gold);
+
+    color:#111;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    z-index:999;
+
+    font-size:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+    transition:.3s;
+
+}
+
+
+.instagram-float:hover{
+
+    transform:scale(1.1);
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:900px){
+
+    .nav-links{
+
+        position:absolute;
+
+        top:82px;
+
+        left:0;
+
+        width:100%;
+
+        background:#0c0b0a;
+
+        display:none;
+
+        flex-direction:column;
+
+        padding:25px;
+
+        gap:24px;
+
+    }
+
+
+    .nav-links.show{
+
+        display:flex;
+
+    }
+
+
+    .menu-btn{
+
+        display:block;
+
+    }
+
+
+    .nav-cta{
+
+        display:none;
+
+    }
+
+
+    .services-heading{
+
+        display:block;
+
+    }
+
+
+    .services-grid{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+
+    .process-grid{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+}
+
+
+@media(max-width:650px){
+
+    .navbar{
+
+        min-height:70px;
+
+        padding:0 18px;
+
+    }
+
+
+    .logo-main{
+
+        font-size:29px;
+
+    }
+
+
+    .nav-links{
+
+        top:70px;
+
+    }
+
+
+    section{
+
+        padding:85px 18px;
+
+    }
+
+
+    .hero-content{
+
+        padding:100px 15px 70px;
+
+    }
+
+
+    .hero::after{
+
+        width:88%;
+
+        height:75%;
+
+    }
+
+
+    .hero h1{
+
+        font-size:62px;
+
+    }
+
+
+    .hero-text{
+
+        font-size:12px;
+
+    }
+
+
+    .services-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .portfolio-grid{
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .photo,
+    .photo:nth-child(1),
+    .photo:nth-child(2),
+    .photo:nth-child(3),
+    .photo:nth-child(4){
+
+        grid-column:span 1;
+
+        min-height:390px;
+
+    }
+
+
+    .why-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .process-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .step{
+
+        border-left:0;
+
+        border-top:1px solid rgba(80,60,30,.2);
+
+    }
+
+
+    .instagram-handle{
+
+        font-size:31px;
+
+    }
+
+
+    .footer{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header>
+
+<div class="navbar">
+
+
+<a href="#home" class="logo">
+
+<div class="logo-main">
+
+Weddings <span>by Babar</span>
+
+</div>
+
+<div class="logo-sub">
+
+Wedding Photography & Films
+
+</div>
+
+</a>
+
+
+<nav class="nav-links" id="navLinks">
+
+<a href="#home">
+Home
+</a>
+
+<a href="#services">
+Services
+</a>
+
+<a href="#portfolio">
+Portfolio
+</a>
+
+<a href="#about">
+About
+</a>
+
+<a href="#contact">
+Contact
+</a>
+
+<a
+href="https://www.instagram.com/weddingsbybabar?hl=en"
+target="_blank"
+class="nav-cta"
+>
+Instagram
+</a>
+
+</nav>
+
+
+<button
+class="menu-btn"
+id="menuBtn"
+>
+☰
+</button>
+
+
+</div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+
+<div class="hero-content">
+
+
+<div class="hero-label">
+
+Wedding Photography • Films • Memories
+
+</div>
+
+
+<h1>
+
+Your Story.<br>
+
+<span>Beautifully Told.</span>
+
+</h1>
+
+
+<p class="hero-text">
+
+Your wedding is more than a single day.
+It is a collection of emotions, people,
+smiles and unforgettable moments.
+
+Weddings by Babar is here to turn those
+moments into memories you can keep forever.
+
+</p>
+
+
+<div class="hero-buttons">
+
+
+<a
+href="#portfolio"
+class="btn btn-gold"
+>
+View Our Work
+</a>
+
+
+<a
+href="https://www.instagram.com/weddingsbybabar?hl=en"
+target="_blank"
+class="btn btn-outline"
+>
+Visit Instagram
+</a>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section class="intro">
+
+<div class="container">
+
+
+<div class="section-label">
+The Art Of Remembering
+</div>
+
+
+<h2 class="intro-title">
+
+Because the day ends.
+<br>
+The memories shouldn't.
+
+</h2>
+
+
+<p class="section-text">
+
+Beautiful wedding photography is about more
+than simply documenting what happened.
+
+It's about preserving the emotions, details
+and people that made your celebration yours.
+
+</p>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+
+<div class="services-heading">
+
+
+<div>
+
+<div class="section-label">
+What We Capture
+</div>
+
+<h2 class="section-title">
+Your Day.<br>
+Every Detail.
+</h2>
+
+</div>
+
+
+<p class="section-text">
+
+From intimate moments to the biggest
+celebrations, every part of your story
+deserves to be remembered.
+
+</p>
+
+
+</div>
+
+
+
+<div class="services-grid">
+
+
+<div class="service">
+
+<div class="service-number">
+01
+</div>
+
+<h3>
+Wedding Photography
+</h3>
+
+<p>
+
+From getting ready to the final celebration,
+capture the emotions and details that make
+your wedding unique.
+
+</p>
+
+<a
+href="#contact"
+class="service-link"
+>
+Discuss Your Wedding →
+</a>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="service-number">
+02
+</div>
+
+<h3>
+Wedding Films
+</h3>
+
+<p>
+
+Turn the sounds, emotions and movement
+of your wedding into a cinematic story
+you can revisit.
+
+</p>
+
+<a
+href="#contact"
+class="service-link"
+>
+Plan Your Film →
+</a>
+
+</div>
+
+
+
+<div class="service">
+
+<div class="service-number">
+03
+</div>
+
+<h3>
+Couples & Portraits
+</h3>
+
+<p>
+
+Beautifully composed portraits that
+capture the connection between two
+people.
+
+</p>
+
+<a
+href="#contact"
+class="service-link"
+>
+Book A Session →
+</a>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PORTFOLIO
+===================================================== -->
+
+<section class="portfolio" id="portfolio">
+
+<div class="container">
+
+
+<div class="section-label">
+Selected Stories
+</div>
+
+
+<h2 class="section-title">
+Moments That<br>
+Stay With You.
+</h2>
+
+
+<p class="section-text">
+
+A dedicated gallery for the real work
+of Weddings by Babar.
+
+Replace the placeholders below with
+their approved wedding photographs.
+
+</p>
+
+
+
+<div class="portfolio-grid">
+
+
+<div class="photo">
+
+<div class="photo-content">
+
+<small>
+Wedding Story
+</small>
+
+<h3>
+The Beginning
+</h3>
+
+</div>
+
+</div>
+
+
+
+<div class="photo">
+
+<div class="photo-content">
+
+<small>
+Couples
+</small>
+
+<h3>
+Two Become One
+</h3>
+
+</div>
+
+</div>
+
+
+
+<div class="photo">
+
+<div class="photo-content">
+
+<small>
+Details
+</small>
+
+<h3>
+Every Little Moment
+</h3>
+
+</div>
+
+</div>
+
+
+
+<div class="photo">
+
+<div class="photo-content">
+
+<small>
+Celebration
+</small>
+
+<h3>
+A Day To Remember
+</h3>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     WHY CHOOSE US
+===================================================== -->
+
+<section class="why" id="about">
+
+<div class="container">
+
+
+<div class="section-label">
+The Difference
+</div>
+
+
+<h2 class="section-title">
+More Than<br>
+A Wedding Album.
+</h2>
+
+
+<div class="why-grid">
+
+
+<div class="why-card">
+
+<span>
+01
+</span>
+
+<h3>
+Emotion First
+</h3>
+
+<p>
+
+The most meaningful photographs
+often happen between the planned moments.
+We focus on genuine emotions and
+natural interactions.
+
+</p>
+
+</div>
+
+
+
+<div class="why-card">
+
+<span>
+02
+</span>
+
+<h3>
+Attention To Detail
+</h3>
+
+<p>
+
+From the smallest decoration to the
+biggest celebration, the details help
+tell the complete story of your day.
+
+</p>
+
+</div>
+
+
+
+<div class="why-card">
+
+<span>
+03
+</span>
+
+<h3>
+Your Story Is Unique
+</h3>
+
+<p>
+
+Every couple and every celebration
+is different. Your photographs should
+feel personal rather than generic.
+
+</p>
+
+</div>
+
+
+
+<div class="why-card">
+
+<span>
+04
+</span>
+
+<h3>
+Memories That Last
+</h3>
+
+<p>
+
+The goal isn't simply to capture
+beautiful pictures. It's to create
+memories you'll want to revisit.
+
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     PROCESS
+===================================================== -->
+
+<section class="process">
+
+<div class="container">
+
+
+<div class="section-label">
+The Experience
+</div>
+
+
+<h2 class="section-title">
+From Your First<br>
+Message To Forever.
+</h2>
+
+
+
+<div class="process-grid">
+
+
+<div class="step">
+
+<div class="step-number">
+01 — CONNECT
+</div>
+
+<h3>
+Tell Us About Your Day
+</h3>
+
+<p>
+
+Share your wedding date,
+venue and what you're looking for.
+
+</p>
+
+</div>
+
+
+
+<div class="step">
+
+<div class="step-number">
+02 — PLAN
+</div>
+
+<h3>
+Build The Plan
+</h3>
+
+<p>
+
+Discuss the moments and
+coverage that matter most to you.
+
+</p>
+
+</div>
+
+
+
+<div class="step">
+
+<div class="step-number">
+03 — CAPTURE
+</div>
+
+<h3>
+Live The Moment
+</h3>
+
+<p>
+
+Enjoy your celebration while
+your story is being captured.
+
+</p>
+
+</div>
+
+
+
+<div class="step">
+
+<div class="step-number">
+04 — REMEMBER
+</div>
+
+<h3>
+Relive Your Story
+</h3>
+
+<p>
+
+Return to the photographs and
+films whenever you want.
+
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INSTAGRAM
+===================================================== -->
+
+<section class="instagram">
+
+<div class="container">
+
+
+<div class="section-label">
+See More Work
+</div>
+
+
+<h2 class="section-title">
+Follow The Story.
+</h2>
+
+
+<p class="section-text">
+
+See the latest work, wedding stories
+and updates from Weddings by Babar
+on Instagram.
+
+</p>
+
+
+<div class="instagram-box">
+
+
+<div class="instagram-icon">
+◎
+</div>
+
+
+<div class="instagram-handle">
+@weddingsbybabar
+</div>
+
+
+<p>
+Follow Weddings by Babar on Instagram.
+</p>
+
+
+<a
+href="https://www.instagram.com/weddingsbybabar?hl=en"
+target="_blank"
+class="btn btn-gold"
+>
+Open Instagram
+</a>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT / CTA
+===================================================== -->
+
+<section class="cta" id="contact">
+
+<div class="container">
+
+
+<div class="section-label">
+Your Wedding Starts Here
+</div>
+
+
+<h2>
+
+Let's Tell<br>
+Your Story.
+
+</h2>
+
+
+<p>
+
+Planning your wedding?
+
+Get in touch with Weddings by Babar
+and start discussing your photography
+and videography requirements.
+
+</p>
+
+
+<a
+href="https://www.instagram.com/weddingsbybabar?hl=en"
+target="_blank"
+class="btn btn-gold"
+>
+Message Us On Instagram
+</a>
+
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+<div class="footer">
+
+
+<div class="footer-logo">
+
+Weddings <span>by Babar</span>
+
+</div>
+
+
+<p>
+© 2026 Weddings by Babar
+</p>
+
+
+<p>
+Wedding Photography • Films
+</p>
+
+
+</div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     FLOATING INSTAGRAM
+===================================================== -->
+
+<a
+href="https://www.instagram.com/weddingsbybabar?hl=en"
+target="_blank"
+class="instagram-float"
+aria-label="Instagram"
+>
+◎
+</a>
+
+
+
+<script>
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+const menuBtn =
+document.getElementById("menuBtn");
+
+const navLinks =
+document.getElementById("navLinks");
+
+
+menuBtn.addEventListener("click", () => {
+
+    navLinks.classList.toggle("show");
+
+    if(navLinks.classList.contains("show")){
+
+        menuBtn.innerHTML = "✕";
+
+    }else{
+
+        menuBtn.innerHTML = "☰";
+
+    }
+
+});
+
+
+/* CLOSE MOBILE MENU */
+
+document
+.querySelectorAll(".nav-links a")
+.forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("show");
+
+        menuBtn.innerHTML = "☰";
+
+    });
+
+});
+
+
+/* =====================================================
+   SCROLL REVEAL
+===================================================== */
+
+const elements =
+document.querySelectorAll(
+    ".service, .photo, .why-card, .step"
+);
+
+
+const observer =
+new IntersectionObserver(
+
+    entries => {
+
+        entries.forEach(entry => {
+
+            if(entry.isIntersecting){
+
+                entry.target.style.opacity = "1";
+
+                entry.target.style.transform =
+                "translateY(0)";
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold:.12
+    }
+
+);
+
+
+elements.forEach(element => {
+
+    element.style.opacity = "0";
+
+    element.style.transform =
+    "translateY(30px)";
+
+    element.style.transition =
+    "opacity .7s ease, transform .7s ease";
+
+    observer.observe(element);
+
+});
+
+</script>
+
+
+</body>
+
+</html>
